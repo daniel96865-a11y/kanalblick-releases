@@ -1,15 +1,15 @@
-![Kanalblick – dein eigener TV-Player für Android und Android TV](./kanalblick-cover.png)
+![Vistalune von DG Studios – TV-Player für Android und Android TV](./vistalune-cover.svg)
 
-# Kanalblick für Android und Android TV
+# Vistalune für Android und Android TV
 
-Deine Sender, Filme und Serien in einer App. Kanalblick spielt deine eigenen IPTV-Quellen ab. Die App bringt **keine Sender, Abos oder Zugangsdaten** mit.
+Deine Sender, Filme und Serien in einer App. Vistalune spielt deine eigenen IPTV-Quellen ab. Die App bringt **keine Sender, Abos oder Zugangsdaten** mit.
 
 | Gerät | Download |
 | --- | --- |
 | Android-Handy oder -Tablet | [Handy-APK herunterladen](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest/download/kanalblick-handy.apk) |
 | Android TV oder Google TV | [TV-APK herunterladen](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest/download/kanalblick-android-tv.apk) |
 
-## Was Kanalblick kann
+## Was Vistalune kann
 
 - **Live-TV, Filme und Serien** getrennt durchsuchen. Sender bleiben in den Kategorien deiner Playlist.
 - **TV-Programm im Player:** Laufende und nächste Sendung, Fortschritt und Restzeit, sofern deine Quelle EPG liefert.
@@ -17,10 +17,10 @@ Deine Sender, Filme und Serien in einer App. Kanalblick spielt deine eigenen IPT
 - **Deine Quelle:** Xtream Codes, M3U/M3U8 mit optionalem XMLTV oder ein einzelner HTTP(S)-Stream.
 - **Auf deinem Gerät:** Favoriten, zuletzt Gesehenes und bereits geladene Listen bleiben lokal. Fürs Abspielen brauchst du weiterhin eine Verbindung zu deiner Quelle.
 
-![Illustration: Senderliste am Handy und Vollbild-Player mit TV-Programm am Fernseher, mit fiktiven Sender- und Programmnamen](./kanalblick-vorschau.png)
+- **Bilddiagnose:** Bei schwarzem Bild zeigt **Bild** im Player, ob zum Beispiel keine Videospur erkannt wird oder ein Verbindungsfehler vorliegt.
 
 ## Installation und Updates
 
-Wähle die APK für dein Gerät. Android kann dich bitten, die Installation aus deiner Download-App zu erlauben. Ab 0.9.4 findest du **Optionen → App → Nach Updates suchen**. Android fragt vor der Installation eines Updates nach. Kanalblick ist eine eigenständige App und ersetzt IPTVstream nicht.
+Wähle die APK für dein Gerät. Android kann dich bitten, die Installation aus deiner Download-App zu erlauben. Ab 0.9.4 findest du **Optionen → App → Nach Updates suchen**. Android fragt vor der Installation eines Updates nach. Vistalune hieß bisher Kanalblick. Installiere das Update direkt über die vorhandene App; deine Playlists, Favoriten und Einstellungen bleiben erhalten. Vistalune ersetzt IPTVstream nicht.
 
 Verwende nur Quellen, die du nutzen darfst, und wenn möglich HTTPS. Die App enthält eine FFmpeg-Audioerweiterung. Lizenz, zugehöriger Quellcode und Build-Hinweise liegen bei der [aktuellen Version](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest).
