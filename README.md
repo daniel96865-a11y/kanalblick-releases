@@ -8,8 +8,8 @@ Deine Sender, Filme und Serien in einer App. Vistalune spielt deine eigenen IPTV
 
 | Gerät | Download |
 | --- | --- |
-| Android-Handy oder -Tablet | [Handy-APK herunterladen](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest/download/Vistalune-Handy.apk) |
-| Android TV oder Google TV | [TV-APK herunterladen](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest/download/Vistalune-Android-TV.apk) |
+| Android-Handy oder -Tablet | [Handy-APK herunterladen](https://github.com/daniel96865-a11y/vistalune-releases/releases/latest/download/Vistalune-Handy.apk) |
+| Android TV oder Google TV | [TV-APK herunterladen](https://github.com/daniel96865-a11y/vistalune-releases/releases/latest/download/Vistalune-Android-TV.apk) |
 
 Die beiden Links laden direkt die passende aktuelle APK. Die älteren Dateinamen mit „kanalblick“ sind nur für bestehende Download- und Update-Links da. JSON und Quellcode brauchst du für die Installation nicht.
 
@@ -27,4 +27,4 @@ Die beiden Links laden direkt die passende aktuelle APK. Die älteren Dateinamen
 
 Wähle die APK für dein Gerät. Android kann dich bitten, die Installation aus deiner Download-App zu erlauben. Ab 0.9.4 findest du **Optionen → App → Nach Updates suchen**. Android fragt vor der Installation eines Updates nach. Vistalune hieß bisher Kanalblick. Installiere das Update direkt über die vorhandene App; deine Playlists, Favoriten und Einstellungen bleiben erhalten. Vistalune ersetzt IPTVstream nicht.
 
-Verwende nur Quellen, die du nutzen darfst, und wenn möglich HTTPS. Die App enthält eine FFmpeg-Audioerweiterung. Lizenz, zugehöriger Quellcode und Build-Hinweise liegen bei der [aktuellen Version](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest).
+Verwende nur Quellen, die du nutzen darfst, und wenn möglich HTTPS. Die App enthält eine FFmpeg-Audioerweiterung. Lizenz, zugehöriger Quellcode und Build-Hinweise liegen bei der [aktuellen Version](https://github.com/daniel96865-a11y/vistalune-releases/releases/latest).
