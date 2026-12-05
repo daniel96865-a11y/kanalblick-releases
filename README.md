@@ -17,11 +17,11 @@ Die beiden Links laden direkt die passende aktuelle APK. Die älteren Dateinamen
 
 Echte Screenshots von Vistalune 0.9.31 aus einem Android-Handy- und einem Android-TV-Emulator. Die Sender und das TV-Programm sind Beispieldaten und nicht im Download enthalten.
 
-**Android-Handy · Live-TV im Farbschema Salbei**
+**Android-Handy · Live-TV im Farbschema Schwarz-Weiß**
 
 <img src="screenshots/vistalune-handy.jpg" alt="Vistalune auf dem Handy: Senderliste, Programmfortschritt und Navigation unten" width="300">
 
-**Android TV · Live-TV im Farbschema Vistalune Violett**
+**Android TV · Live-TV im Farbschema Schwarz-Weiß**
 
 <img src="screenshots/vistalune-android-tv.jpg" alt="Vistalune auf Android TV: breite Senderliste mit Programmfortschritt und hervorgehobenem Fernbedienungsfokus" width="820">
 
