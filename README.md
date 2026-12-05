@@ -4,10 +4,14 @@
 
 Deine Sender, Filme und Serien in einer App. Vistalune spielt deine eigenen IPTV-Quellen ab. Die App bringt **keine Sender, Abos oder Zugangsdaten** mit.
 
+## Download: Eine APK pro Gerät
+
 | Gerät | Download |
 | --- | --- |
 | Android-Handy oder -Tablet | [Handy-APK herunterladen](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest/download/Vistalune-Handy.apk) |
 | Android TV oder Google TV | [TV-APK herunterladen](https://github.com/daniel96865-a11y/kanalblick-releases/releases/latest/download/Vistalune-Android-TV.apk) |
+
+Die beiden Links laden direkt die passende aktuelle APK. Die älteren Dateinamen mit „kanalblick“ sind nur für bestehende Download- und Update-Links da. JSON und Quellcode brauchst du für die Installation nicht.
 
 ## Was Vistalune kann
 
